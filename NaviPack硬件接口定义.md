@@ -37,7 +37,7 @@
 <br>
 
 ###**3.3 J13 USB 从机接口**
- ![](http://yqall02.baidupcs.com/file/0f69886f84b978adaddfff70b5bf92ed?bkt=p3-14000f69886f84b978adaddfff70b5bf92edd201a552000000003737&fid=3290642992-250528-623629122445929&time=1470793616&sign=FDTAXGERLBH-DCb740ccc5511e5e8fedcff06b081203-38uG4OK2yUvGe6nWoVrtbShgM%2Fk%3D&to=yqhb&fm=Yan,B,T,t&sta_dx=0&sta_cs=0&sta_ft=png&sta_ct=0&fm2=Yangquan,B,T,t&newver=1&newfm=1&secfm=1&flow_ver=3&pkey=14000f69886f84b978adaddfff70b5bf92edd201a552000000003737&sl=77201487&expires=8h&rt=pr&r=606039561&mlogid=5158260060682601496&vuk=3290642992&vbdid=2986531449&fin=QQ%E6%88%AA%E5%9B%BE20160808201029.png&fn=QQ%E6%88%AA%E5%9B%BE20160808201029.png&slt=pm&uta=0&rtype=1&iv=0&isw=0&dp-logid=5158260060682601496&dp-callid=0.1.1)  
+ ![](http://obq6hohmw.bkt.clouddn.com/7.jpg)  
  
 |PIN|	信号名|	描述|	类型/方向|	电压| 
 | --------   | :----:| :----:  |:----:  |:----:  |
@@ -49,7 +49,7 @@
 
 
 ###**3.4  oJ3 UART 通讯接口**  
-![](http://yqall02.baidupcs.com/file/0f69886f84b978adaddfff70b5bf92ed?bkt=p3-14000f69886f84b978adaddfff70b5bf92edd201a552000000003737&fid=3290642992-250528-623629122445929&time=1470793616&sign=FDTAXGERLBH-DCb740ccc5511e5e8fedcff06b081203-38uG4OK2yUvGe6nWoVrtbShgM%2Fk%3D&to=yqhb&fm=Yan,B,T,t&sta_dx=0&sta_cs=0&sta_ft=png&sta_ct=0&fm2=Yangquan,B,T,t&newver=1&newfm=1&secfm=1&flow_ver=3&pkey=14000f69886f84b978adaddfff70b5bf92edd201a552000000003737&sl=77201487&expires=8h&rt=pr&r=606039561&mlogid=5158260060682601496&vuk=3290642992&vbdid=2986531449&fin=QQ%E6%88%AA%E5%9B%BE20160808201029.png&fn=QQ%E6%88%AA%E5%9B%BE20160808201029.png&slt=pm&uta=0&rtype=1&iv=0&isw=0&dp-logid=5158260060682601496&dp-callid=0.1.1)  
+![](http://obq6hohmw.bkt.clouddn.com/7.jpg)  
 
 |PIN|	信号名|	描述|	类型/方向|	电压|  
 | --------   | :----: | :----:  | :----:  |:----:  | 
@@ -62,7 +62,7 @@
 
 
 ###**3.5 J3 UART 通讯接口**  
- ![](http://yqall02.baidupcs.com/file/0f69886f84b978adaddfff70b5bf92ed?bkt=p3-14000f69886f84b978adaddfff70b5bf92edd201a552000000003737&fid=3290642992-250528-623629122445929&time=1470793616&sign=FDTAXGERLBH-DCb740ccc5511e5e8fedcff06b081203-38uG4OK2yUvGe6nWoVrtbShgM%2Fk%3D&to=yqhb&fm=Yan,B,T,t&sta_dx=0&sta_cs=0&sta_ft=png&sta_ct=0&fm2=Yangquan,B,T,t&newver=1&newfm=1&secfm=1&flow_ver=3&pkey=14000f69886f84b978adaddfff70b5bf92edd201a552000000003737&sl=77201487&expires=8h&rt=pr&r=606039561&mlogid=5158260060682601496&vuk=3290642992&vbdid=2986531449&fin=QQ%E6%88%AA%E5%9B%BE20160808201029.png&fn=QQ%E6%88%AA%E5%9B%BE20160808201029.png&slt=pm&uta=0&rtype=1&iv=0&isw=0&dp-logid=5158260060682601496&dp-callid=0.1.1) 
+ ![](http://obq6hohmw.bkt.clouddn.com/7.jpg) 
  
 |PIN|	信号名|	描述|	类型/方向|	电压|  
 | --------   | :----: | :----:  | :----:  |:----:  | 
