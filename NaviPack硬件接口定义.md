@@ -11,10 +11,8 @@
 ##2.	接口位置　　
 ![](http://obq6hohmw.bkt.clouddn.com/2.jpg)
 <br>
-比如
 ![](http://obq6hohmw.bkt.clouddn.com/3.jpg)
 <br>
-
 　　　　　　　图２<br>   
 ![](http://yqall02.baidupcs.com/file/422b6cbf9faf9470884ea0e5a8c8e1e4?bkt=p3-1400422b6cbf9faf9470884ea0e5a8c8e1e4c2c1c885000000011a8f&fid=3290642992-250528-793008298545348&time=1470794421&sign=FDTAXGERLBH-DCb740ccc5511e5e8fedcff06b081203-wC0uOPK%2ByjX3Jlf8syWcy53Tv7A%3D&to=yqhb&fm=Yan,B,T,t&sta_dx=0&sta_cs=0&sta_ft=png&sta_ct=0&fm2=Yangquan,B,T,t&newver=1&newfm=1&secfm=1&flow_ver=3&pkey=1400422b6cbf9faf9470884ea0e5a8c8e1e4c2c1c885000000011a8f&sl=81264719&expires=8h&rt=pr&r=660041053&mlogid=5158476113128925151&vuk=3290642992&vbdid=2986531449&fin=QQ%E6%88%AA%E5%9B%BE20160810095721.png&fn=QQ%E6%88%AA%E5%9B%BE20160810095721.png&slt=pm&uta=0&rtype=1&iv=0&isw=0&dp-logid=5158476113128925151&dp-callid=0.1.1)<br>
 　　　　　　　图3<br> 
