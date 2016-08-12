@@ -37,7 +37,7 @@
 <br>
 
 ###**3.3 J13 USB 从机接口**
- ![](http://obq6hohmw.bkt.clouddn.com/7.jpg)  
+　　　　![](http://obq6hohmw.bkt.clouddn.com/7.jpg)  
  
 |PIN|	信号名|	描述|	类型/方向|	电压| 
 | --------   | :----:| :----:  |:----:  |:----:  |
@@ -49,7 +49,7 @@
 
 
 ###**3.4  oJ3 UART 通讯接口**  
-![](http://obq6hohmw.bkt.clouddn.com/7.jpg)  
+　　　　　![](http://obq6hohmw.bkt.clouddn.com/7.jpg)  
 
 |PIN|	信号名|	描述|	类型/方向|	电压|  
 | --------   | :----: | :----:  | :----:  |:----:  | 
@@ -62,7 +62,7 @@
 
 
 ###**3.5 J3 UART 通讯接口**  
- ![](http://obq6hohmw.bkt.clouddn.com/7.jpg) 
+ 　　　　　　![](http://obq6hohmw.bkt.clouddn.com/7.jpg) 
  
 |PIN|	信号名|	描述|	类型/方向|	电压|  
 | --------   | :----: | :----:  | :----:  |:----:  | 
