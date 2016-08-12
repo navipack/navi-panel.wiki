@@ -17,7 +17,7 @@
 
 ##3.	接口定义  
 ###**3.1 J6 USB 主机接口**　　
-![](http://obq6hohmw.bkt.clouddn.com/5.png) <br> 
+![](http://obq6hohmw.bkt.clouddn.com/5.jpg) <br> 
 
 |PIN|	信号名|	描述|	类型/方向|	电压|  
 | --------   | :-----:  | :----:  |:----:  | :----:  |   
