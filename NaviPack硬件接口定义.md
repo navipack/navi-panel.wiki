@@ -9,7 +9,7 @@
 
 
 ##2.	接口位置　　
-![](http://pan.baidu.com/s/1kVMzgA7)
+![](http://yqall02.baidupcs.com/file/aaa220337a5ba971889bc2bcbe0b4b85?bkt=p3-1400aaa220337a5ba971889bc2bcbe0b4b8590da6f43000000009421&fid=3290642992-250528-256807343273357&time=1470967007&sign=FDTAXGERLBH-DCb740ccc5511e5e8fedcff06b081203-vackWAPCAUbqFdz5wQmpUL5ZNVo%3D&to=yqhb&fm=Yan,B,T,t&sta_dx=0&sta_cs=0&sta_ft=gif&sta_ct=0&fm2=Yangquan,B,T,t&newver=1&newfm=1&secfm=1&flow_ver=3&pkey=1400aaa220337a5ba971889bc2bcbe0b4b8590da6f43000000009421&sl=69861454&expires=8h&rt=pr&r=841977053&mlogid=5204804371936645530&vuk=3290642992&vbdid=1099316943&fin=QQ%E6%88%AA%E5%9B%BE20160810101154%281%29.gif&fn=QQ%E6%88%AA%E5%9B%BE20160810101154%281%29.gif&slt=pm&uta=0&rtype=1&iv=0&isw=0&dp-logid=5204804371936645530&dp-callid=0.1.1)
 <br>
 　　　　　　图１<br>
 ![](http://pan.baidu.com/s/1bpqlxCF)<br>
