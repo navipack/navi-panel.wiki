@@ -11,7 +11,7 @@
 ##2.	接口位置　　
 ![](http://obq6hohmw.bkt.clouddn.com/2.jpg)
 <br>
-![](http://obq6hohmw.bkt.clouddn.com/3.jpg)
+![](http://obq6hohmw.bkt.clouddn.com/1.jpg)
 <br>
 ![](http://obq6hohmw.bkt.clouddn.com/4.jpg)<br>
 
