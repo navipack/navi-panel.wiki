@@ -10,7 +10,7 @@
 　　设备启动后，底盘控制器，需要按照固定的周期（10~50ms）不停地上报自己的工作状态和各种传感器参数(状态寄存器的传感器部分)，并等待算法控制器的运动控制命令（控制寄存器的TargetLineVelocity，TargetAngleVelocity）。当底盘控制器收到运动控制命令后，开始控制电机，实现两个Velocity的控制。  
 　　同时，算法控制器，等待人机接口的命令，并根据需要，发送地图，路径规划点，激光雷达的数据到人机接口板。  
 　　整体流程如下图所示：  
-　　　![](http://obq6hohmw.bkt.clouddn.com/8.jpg)  
+　　　![](http://obq6hohmw.bkt.clouddn.com/9.jpg)  
 
 
 #**3.	常见问题解答**  
