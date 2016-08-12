@@ -30,7 +30,7 @@
 
 
 ###**3.2  J1 HDMI 接口**
- 　　　　　　　　　　![](http://yqall02.baidupcs.com/file/1e421d7c0d694bb24c89e5afa5512741?bkt=p3-14001e421d7c0d694bb24c89e5afa5512741ca1778ce0000000075f9&fid=3290642992-250528-764022067783940&time=1470793549&sign=FDTAXGERLBH-DCb740ccc5511e5e8fedcff06b081203-te3s%2B%2B9eUc4JC%2FmTre2KciEcBn0%3D&to=yqhb&fm=Yan,B,T,t&sta_dx=0&sta_cs=0&sta_ft=png&sta_ct=0&fm2=Yangquan,B,T,t&newver=1&newfm=1&secfm=1&flow_ver=3&pkey=14001e421d7c0d694bb24c89e5afa5512741ca1778ce0000000075f9&sl=77201487&expires=8h&rt=pr&r=760480136&mlogid=5158242150465760429&vuk=3290642992&vbdid=2986531449&fin=QQ%E6%88%AA%E5%9B%BE20160808200811.png&fn=QQ%E6%88%AA%E5%9B%BE20160808200811.png&slt=pm&uta=0&rtype=1&iv=0&isw=0&dp-logid=5158242150465760429&dp-callid=0.1.1)　　
+ 　　　　　　　　　　![](http://obq6hohmw.bkt.clouddn.com/6.jpg)　　
 
 
 备注：提供了调试可视化接口，正常情况下不使用。
